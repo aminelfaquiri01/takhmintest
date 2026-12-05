@@ -4,133 +4,98 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#f7f3ea">
-  <meta name="description" content="سياسة خصوصية لعبة أسد التخمين للأجهزة العاملة بنظام أندرويد.">
-  <title>سياسة الخصوصية - أسد التخمين</title>
+  <meta name="description" content="أسد التخمين، لعبة كرة القدم التي تختبر معلوماتك وتجمع عشاق اللعبة.">
+  <title>أسد التخمين | تحدّاك تعرف!</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="home-page">
   <header class="topbar">
     <div class="topbar__inner">
-      <a class="brand" href="#" aria-label="أسد التخمين">
-        <span class="brand__mark" aria-hidden="true">
-          <svg viewBox="0 0 48 48" role="img">
-            <path d="M24 4 42 14v20L24 44 6 34V14Z" fill="currentColor"/>
-            <path d="M24 10c-6.2 0-11 4.7-11 10.7 0 4.3 2.4 7.8 5.8 9.6V36h10.4v-5.7c3.4-1.8 5.8-5.3 5.8-9.6C35 14.7 30.2 10 24 10Z" fill="#f7f3ea"/>
-            <circle cx="19.5" cy="21" r="1.5" fill="#18392d"/>
-            <circle cx="28.5" cy="21" r="1.5" fill="#18392d"/>
-            <path d="M19.5 27.5c2.7 2.2 6.3 2.2 9 0" fill="none" stroke="#18392d" stroke-width="2" stroke-linecap="round"/>
-          </svg>
-        </span>
+      <a class="brand" href="index.html" aria-label="أسد التخمين - الرئيسية">
+        <img class="brand__logo" src="logoasad.png" alt="">
         <span>
           <strong>أسد التخمين</strong>
           <small>ASAD TAKHMIN</small>
         </span>
       </a>
-      <button class="print-button" id="printButton" type="button" aria-label="طباعة سياسة الخصوصية">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v7H6Z"/>
-        </svg>
-        <span>طباعة</span>
-      </button>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="index.html" aria-current="page">الرئيسية</a>
+        <a href="privacy.html">سياسة الخصوصية</a>
+      </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero" aria-labelledby="page-title">
-      <div class="hero__eyebrow">
-        <span class="eyebrow-dot"></span>
-        وثيقة الخصوصية
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero__content">
+        <p class="home-hero__eyebrow"><span class="eyebrow-dot"></span> لعشاق كرة القدم</p>
+        <h1 id="home-title">تحدّاك <span>تعرف!</span></h1>
+        <p class="home-hero__lead">هل أنت مستعد لاختبار معلوماتك الكروية؟ ادخل عالم أسد التخمين، واستمتع بتحديات كرة القدم واكتشف كم تعرف عن اللعبة.</p>
+        <div class="home-hero__actions">
+          <a class="button button--primary" href="#about">اكتشف اللعبة <span aria-hidden="true">←</span></a>
+          <a class="button button--quiet" href="privacy.html">سياسة الخصوصية</a>
+        </div>
+        <div class="home-hero__note">
+          <span class="note-icon" aria-hidden="true">★</span>
+          <span>متعة كروية تجمع الأصدقاء وعشاق المستديرة</span>
+        </div>
       </div>
-      <h1 id="page-title">سياسة الخصوصية</h1>
-      <p class="hero__subtitle">أسد التخمين <span>Asad Takhmin</span></p>
-      <div class="published">
-        <span>تاريخ النشر</span>
-        <time datetime="2026-12-05">5 ديسمبر 2026</time>
+      <div class="home-hero__art">
+        <div class="hero-orbit hero-orbit--one"></div>
+        <div class="hero-orbit hero-orbit--two"></div>
+        <img src="logoasad.png" alt="شعار أسد التخمين: أسد يرتدي قميص المنتخب المغربي مع كرة قدم وعلامة استفهام">
+        <span class="floating-ball" aria-hidden="true">⚽</span>
+        <span class="floating-question" aria-hidden="true">؟</span>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="انتقل إلى نبذة عن اللعبة">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <span class="section-kicker">اللعبة تبدأ بسؤال</span>
+        <h2 id="about-title">كرة القدم، بنكهة التخمين</h2>
+        <p>أسد التخمين تجربة مرحة لعشاق كرة القدم، تجمع بين الحماس وحب المعرفة الكروية.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-card__icon" aria-hidden="true">؟</span>
+          <h3>اختبر معلوماتك</h3>
+          <p>فكّر جيداً، خمّن الإجابة، وأثبت أنك تعرف تفاصيل اللعبة.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-card__icon feature-card__icon--ball" aria-hidden="true">⚽</span>
+          <h3>عِش أجواء الكرة</h3>
+          <p>أجواء كروية ممتعة صُممت لكل من يحب كرة القدم وتحدياتها.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-card__icon" aria-hidden="true">★</span>
+          <h3>شارك الحماس</h3>
+          <p>استمتع بالتخمين وشارك أجواء التحدي مع أصدقائك ومحبي الكرة.</p>
+        </article>
       </div>
     </section>
 
-    <article class="policy">
-      <div class="policy__intro">
-        تلتزم لعبة <strong>أسد التخمين</strong> ("نحن"، أو "الخاصة بنا") بحماية خصوصيتك وبياناتك الشخصية. توضح سياسة الخصوصية هذه كيف نقوم بجمع واستخدام وحماية المعلومات الخاصة بك عند استخدامك لتطبيقنا على أجهزة أندرويد.
+    <section class="privacy-banner" aria-labelledby="privacy-title">
+      <div>
+        <span class="section-kicker">خصوصيتك تهمنا</span>
+        <h2 id="privacy-title">نؤمن أن اللعب الممتع يبدأ بالثقة</h2>
+        <p>اطّلع على سياسة الخصوصية لمعرفة كيف نتعامل مع المعلومات عند استخدام اللعبة.</p>
       </div>
-
-      <section class="policy-section" id="collection">
-        <div class="section-number">01</div>
-        <div class="section-content">
-          <h2>المعلومات التي نجمعها</h2>
-          <p>قد نحتاج إلى معالجة بعض المعلومات المحدودة لتشغيل اللعبة وتحسين تجربة اللعب، وتشمل المعلومات التي قد يجمعها التطبيق بحسب الميزات المستخدمة:</p>
-          <ul class="check-list">
-            <li>معلومات الجهاز الأساسية، مثل نوعه وإصدار نظام أندرويد، لأغراض الدعم والتوافق.</li>
-            <li>بيانات الاستخدام والتفاعل داخل اللعبة، مثل تقدّم اللعب والنتائج والإعدادات المفضلة.</li>
-            <li>معلومات تقنية غير مباشرة، مثل سجلات الأعطال وبيانات الأداء، للمساعدة في اكتشاف المشكلات وإصلاحها.</li>
-            <li>المعلومات التي تختار تقديمها طوعاً عند التواصل معنا، مثل عنوان البريد الإلكتروني ومحتوى الرسالة.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="policy-section" id="usage">
-        <div class="section-number">02</div>
-        <div class="section-content">
-          <h2>كيف نستخدم معلوماتك</h2>
-          <p>نستخدم المعلومات المجمعة للأغراض التالية:</p>
-          <ul class="check-list">
-            <li>تشغيل ميزات اللعبة وتقديم تجربة لعب مستقرة ومناسبة للجهاز.</li>
-            <li>حفظ تقدّم اللعب والإعدادات وتبسيط عملية استخدام التطبيق.</li>
-            <li>تحليل الاستخدام بصورة جماعية وتحسين المحتوى والأداء والواجهة.</li>
-            <li>معالجة طلبات الدعم والرد على الاستفسارات وحل المشكلات الفنية.</li>
-            <li>حماية التطبيق والمستخدمين والامتثال للقوانين والأنظمة المعمول بها.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="policy-section" id="security">
-        <div class="section-number">03</div>
-        <div class="section-content">
-          <h2>أمان البيانات</h2>
-          <p>نحن نتخذ إجراءات أمنية تقنية وتنظيمية مناسبة لحماية معلوماتك من الوصول غير المصرح به، أو التغيير، أو الإفصاح، أو التدمير. ومع ذلك، لا يمكن ضمان أمان مطلق لأي طريقة نقل أو تخزين عبر الإنترنت.</p>
-        </div>
-      </section>
-
-      <section class="policy-section" id="children">
-        <div class="section-number">04</div>
-        <div class="section-content">
-          <h2>خصوصية الأطفال</h2>
-          <p>تعتبر لعبتنا مناسبة لجميع الأعمار وعشاق كرة القدم. نحن لا نجمع عن علم أي معلومات شخصية قابلة للتحديد من الأطفال دون سن 13 عاماً. وإذا علمتَ أن طفلاً دون سن 13 عاماً قد زوّدنا بمعلومات شخصية، يرجى التواصل معنا لاتخاذ الإجراء المناسب.</p>
-        </div>
-      </section>
-
-      <section class="policy-section" id="changes">
-        <div class="section-number">05</div>
-        <div class="section-content">
-          <h2>التغييرات على سياسة الخصوصية</h2>
-          <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ النشر، وننصحك بمراجعتها بصورة دورية.</p>
-        </div>
-      </section>
-
-      <section class="policy-section policy-section--contact" id="contact">
-        <div class="section-number">06</div>
-        <div class="section-content">
-          <h2>تواصل معنا</h2>
-          <p>إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية الخاصة بنا، يمكنك التواصل معنا عبر البريد الإلكتروني الداعم للاتصال داخل التطبيق أو من خلال صفحة المطور على متجر غوغل بلاي.</p>
-        </div>
-      </section>
-    </article>
+      <a class="button button--light" href="privacy.html">اقرأ سياسة الخصوصية <span aria-hidden="true">←</span></a>
+    </section>
   </main>
 
   <footer>
     <div class="footer__inner">
-      <div class="footer-brand">
-        <span class="footer-brand__mark" aria-hidden="true">أ</span>
+      <a class="footer-brand" href="index.html">
+        <img src="logoasad.png" alt="">
         <span>أسد التخمين</span>
-      </div>
+      </a>
+      <a class="footer-link" href="privacy.html">سياسة الخصوصية</a>
       <p>جميع الحقوق محفوظة © 2026</p>
     </div>
   </footer>
-
-  <button class="back-to-top" id="backToTop" type="button" aria-label="العودة إلى أعلى الصفحة">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
-  </button>
-
-  <script src="script.js"></script>
 </body>
 </html>
